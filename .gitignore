@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+langgraph_env3/Lib/
+langgraph_env3/Scripts/
+langgraph_env3/Include/
+langgraph_env3/pyvenv.cfg
+langgraph_env3/share/
+langgraph_env3/tools/
+langgraph_env3/Tools/
+langgraph_env3/Lib/site-packages/
+langgraph_env3/Lib/site-packages/*
+
+# Ignore environment files
+.env
+.env.*
+
+# Bytecode and temp files
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# Ignore local notebook checkpoints
+.ipynb_checkpoints/
